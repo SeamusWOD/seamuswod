@@ -1,4 +1,4 @@
-👋 Hi, I’m @EldonSamuelson. [It's an anagram](https://eldonsamuelson.github.io/).
+👋 Hi, I’m @EldonSamuelson, better known as Séamus [It's an anagram of my name](https://eldonsamuelson.github.io/).
 
 👀 I’m interested in remote sensing 🛰️, film photography 🎞️📷, and website development 👷🌐.
 
