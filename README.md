@@ -1,6 +1,6 @@
 👋 Hi, I’m Séamus. 
 
-👀 I’m interested in remote sensing 🛰️, film photography 🎞️📷, and website development 👷🌐.
+👀 I’m interested in remote sensing 🛰️, film photography 🎞️📷, and [web development](https://seamuswod.github.io/) 👷🌐.
 
 ⏰ Currently I: 
   - 🌊 Am a GIS & Remote Sensing Specialist at [Aquascope](https://www.aquascope.com/)
