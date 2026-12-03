@@ -1,4 +1,4 @@
-👋 Hi, I’m @EldonSamuelson, better known as Séamus [It's an anagram of my name](https://eldonsamuelson.github.io/).
+👋 Hi, I’m Séamus. 
 
 👀 I’m interested in remote sensing 🛰️, film photography 🎞️📷, and website development 👷🌐.
 
@@ -15,6 +15,6 @@
 
 
 <!---
-EldonSamuelson/EldonSamuelson is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+SeamusWOD is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
